@@ -4,8 +4,8 @@ This folder records what the Lean 4 kernel said about the Lean sources of the pr
 
 ## What is published
 
-* Source: `ShantiDraconis/M-Core`, commit `390e3781109fa42e977d143caa9204ed94166a7b` (2026-10-27T20:01:22Z).
-* 589 files: 583 `.lean` files and the Lake files (`lakefile.*`, `lean-toolchain`, `lake-manifest.json`), plus 2 license or origin file(s) that third-party code requires (`atk-kernel/ATK/FltRegular/LICENSE`, `atk-kernel/ATK/FltRegular/ORIGEM.md`). Paths are the same as in the source repository.
+* Source: `ShantiDraconis/M-Core`, commit `5a3a27bcd24f9e302526d6569b446c422605550f` (2026-11-09T21:00:26Z). This is newer than the commit MVEI verified (`390e378`); the files added since then are covered in [Added after the verified commit](#added-after-the-verified-commit).
+* 611 files: 605 `.lean` files and the Lake files (`lakefile.*`, `lean-toolchain`, `lake-manifest.json`), plus 2 license or origin file(s) that third-party code requires (`atk-kernel/ATK/FltRegular/LICENSE`, `atk-kernel/ATK/FltRegular/ORIGEM.md`). Paths are the same as in the source repository.
 * Nothing else from the private repository is published (documents, commercial license, prompts, storefront material). The `Contaminated/` folder, which the author quarantined and marked as never evidence, is left out too.
 * `SOURCES.sha256` lists every published file with its SHA-256. From the repository root: `sha256sum -c mvei/SOURCES.sha256`.
 
@@ -57,8 +57,44 @@ The `.lean` files of the verified commit declare 9 572 `theorem`/`lemma` (counti
 * `correcoes/z-provas-reparadas.patch` (prova que não passava no kernel (o enunciado fica igual), 18 file(s)): applies to the published sources: `git apply -p1 --directory=imports/M-Core mvei/correcoes/z-provas-reparadas.patch` (in order, after the ones above)
 * `correcoes/zy-enunciados-do-autor.patch` (enunciado reescrito a pedido do autor (o original, como escrito, fica registrado), 3 file(s)): made for the verified commit; it does not apply to the published commit as is
 
+## Added after the verified commit
+
+Between the verified commit `390e378` and the published commit `5a3a27b`, 22 `.lean` files were added and 1 changed (`atk-kernel/ATK.lean`, which only adds their imports). No other published file changed. The MVEI tables above do not cover these files. Their 262 theorems were checked by the Lean kernel outside MVEI:
+
+* **M-Core CI** (private repository), job "Lean 4 + Mathlib — compilação e auditoria de axiomas":
+  * run 41828386817 on commit `a777620`: T1 GREEN: 8665/8665 theorems with only the standard axioms; sources_sha256 f844898a5e67989235a5fe7c5e32490a88c3e5098d11857878b901d1bb64a797
+  * run 41917163252 on commit `14cb7fc`: T6 GREEN: 8741/8741 theorems with only the standard axioms; sources_sha256 1f002f591987f141cd38570a2361e04a08977cc3424475201edc031d8f03989e
+  * run 42042630073 on commit `f8ee71c`: T1 GREEN: 8765/8765 theorems with only the standard axioms; sources_sha256 65198347440b822f21fb3f26f0d970a651ccfcabc4cfb3ecac4f88a4c3ddbb5f (round 105: FracoesMalha, FracoesMalhaZeros)
+  * run 42060186887 on commit `d8156ac`: T1 GREEN: 8790/8790 theorems with only the standard axioms; sources_sha256 f1eec42429f70d285ddc6c9b41ef66c47f361a6082c6cea8eb6b9de7d7ab139a (rounds 105–106: FracoesLinearizacao, FracoesPrimons; the merge commits after it change only audits/)
+  * run 42087496333 on commit `f51683c`: T1 GREEN: CERTIFIED 8821/8821 theorems with only the standard axioms; sources_sha256 9809bbd14ce17794246df727bf65aa6ab3957ad3775987ae22c151aa218f98bd (round 107: FracoesFermions, FracoesFermionsRH, FracoesZerosTriviais; the later commits change only audits/ and Python)
+* **Local build**: `lake build` of the added modules with Lean v4.34.1 (the `atk-kernel` toolchain) and `#print axioms` for each theorem. All depend only on `propext`, `Classical.choice` and `Quot.sound` (a few on a subset of them); the ones whose closure needs the whole Mathlib (`FracoesMalhaZeros`, `FracoesFermionsRH`) were certified by the CI runs above. None uses `sorry`, `admit`, `native_decide` or a declared `axiom`.
+
+| File | Theorems | Content |
+|---|---:|---|
+| `atk-kernel/ATK/ZeroClasses/PontesRH.lean` | 33 | Six proposed "bridges" to RH. Each one turns out to be a theorem, equivalent to RH, or ill-posed: `c ≤ ½` is RH, the induction step `RHAte T → RHAte (T + δ)` is RH, and Hilbert–Pólya (eigenvalue form) implies RH. |
+| `atk-kernel/ATK/ZeroClasses/PontesRHAbscissa.lean` | 4 | The same `c` as the abscissa of `Σ μ(n)n^{−s}`. |
+| `atk-kernel/ATK/FracoesChi.lean` | 22 | `χ = 1/p + 1/q + 1/r − 1`: trichotomy, the gap `1/42` at `(2,3,7)`, orders of the polyhedral groups, Hurwitz's bound `84(g − 1)`, Euler `V − E + F = 2`, Beal exponents and `χ`. |
+| `atk-kernel/ATK/FracoesBernoulli.lean` | 20 | `ζ(−1) = −1/12`, `ζ(−3) = 1/120`, `ζ(−5)`, `ζ(−7)`, `ζ(−9)` from Bernoulli numbers; von Staudt–Clausen for small indices. |
+| `atk-kernel/ATK/FracoesGama.lean` | 13 | Continued fractions with a rational tail for the ordinates of zeros of `ζ`, from rational balls taken as hypotheses. |
+| `atk-kernel/ATK/FracoesEscala.lean` | 8 | Scaling law `∫‖k^a f(k·)‖^q = k^{aq−d}∫‖f‖^q`; criticality of Navier–Stokes and Yang–Mills. |
+| `atk-kernel/ATK/FracoesSAT.lean` | 5 | The `7/8` clause average for 3-SAT and the binomial identity behind Schöning's walk. |
+| `atk-kernel/ATK/FracoesGamaZeros.lean` | 1 | The continued fractions above for three certified zeros. |
+| `atk-kernel/ATK/FracoesParRecorde.lean` | 16 | The closest pair of zeros in the certified data (12 363 187 982 787/788), from its two Arb balls taken as hypotheses: continued fractions of both fractional parts with a rational tail, the simplest fraction in each ball (minimal by Farey neighbours), the gap and `−Δγ²/2` in exact rationals, and `3/2000 < s < 1/600 < 1/400 < s` of the previous record pair. |
+| `atk-kernel/ATK/FracoesSATMedia.lean` | 8 | Every 3-CNF formula with distinct variables per clause: the average number of satisfied clauses is exactly `7m/8`, and some assignment satisfies at least `7m/8` (Johnson). |
+| `atk-kernel/ATK/OSLacuna.lean`, `OSTransferencia.lean`, `OSProcesso.lean`, `OSSimetria.lean`, `OSExemplo.lean` | 52 | Osterwalder–Schrader reconstruction in time: Hilbert space from a reflection-positive stationary measure, transfer matrix `e^{−tH}`, spectral gap from exponential clustering, symmetries as isometries, an example in `ℂ²` where the bound is attained. Published before as branch-only theorems (`branches/M-Core/atk_rh-rho-independent/`); now in the default branch. |
+| `atk-kernel/ATK/FracoesMalha.lean` | 22 | A mesh of 16 directions `s = c + γ₁e^{ikπ/8}` around even centres: translation and mirror laws (`|ζ|` equal on conjugate directions), rings with `c ≥ 16` free of zeros with `|ζ − 1| ≤ 2^{2−σ}(π²/6 − 1)` (centre 600 270: `≤ 2^{−600 253}`), the shift operator `ζ(−1−s)ζ(s)4π² = −(s+1)sζ(s+2)ζ(1−s)`, and the minimum of `|ζ(−2m−δ)|` at `m = 3` for `δ ∈ [0.13, 0.14]`. |
+| `atk-kernel/ATK/FracoesMalhaZeros.lean` | 2 | With the certified first zero `γ₁`: on the 180° axis the ring of centre 8 has the smallest `|ζ|` among even centres `≤ 12`. |
+| `atk-kernel/ATK/FracoesLinearizacao.lean` | 4 | Exact law near the trivial zeros: `|ζ(−2m−δ)| = 2|sin(πδ/2)|·K_m(δ)` with `K_m(δ) = (2π)^{−(2m+1+δ)}Γ(2m+1+δ)|ζ(2m+1+δ)|`, and `2δK_m ≤ |ζ(−2m−δ)| ≤ πδK_m` for `0 < δ < 1`. |
+| `atk-kernel/ATK/FracoesPrimons.lean` | 21 | The prime gas (modes `n` with energy `log n`) as Osterwalder–Schrader data: mass gap exactly `log 2` (bound from the OS reconstruction, attained by `n = 2`) and `ζ(σ) = Tr e^{−σH}` as a limit of partial traces. |
+| `atk-kernel/ATK/FracoesFermions.lean` | 14 | The fermionic prime gas: Witten index `Σ_{d∣n} μ(d) = [n = 1]`, `Σ μ(n)n^{−s} = 1/ζ(s)` for `Re s > 1`, and for every `θ`: `ζ ≠ 0` on `Re s > θ` ⟺ `1/ζ` has a holomorphic continuation to `Re s > θ` (removable singularity at `s = 1`; identity principle on the upper half-strip, `ζ(s̄) = conj ζ(s)`). |
+| `atk-kernel/ATK/FracoesFermionsRH.lean` | 5 | RH ⟺ `1/ζ = Σ μ(n)n^{−s}` continues holomorphically to `Re s > ½`; the zero-free abscissa `c` equals the holomorphy abscissa of `1/ζ`. Equivalences only: RH stays open. |
+| `atk-kernel/ATK/FracoesZerosTriviais.lean` | 12 | The trivial zeros are simple: `‖ζ′(−2m)‖ = (2m)!·|ζ(2m+1)|/(2(2π)^{2m}) ≠ 0` for `m ≥ 1` (limit `δ → 0⁺` of the exact law of `FracoesLinearizacao`), e.g. `|ζ′(−2)| = ζ(3)/(4π²)`. |
+
+None of these theorems proves the Riemann hypothesis or any other open problem. Several are equivalences with RH, which stays open. Each theorem with its file, line and axioms is in [`AFTER_VERIFIED_COMMIT.csv`](AFTER_VERIFIED_COMMIT.csv).
+
 ## Files in this folder
 
+* `AFTER_VERIFIED_COMMIT.csv` — the 262 theorems of the files added after the verified commit: file, line, name, axioms, state
 * `VERIFICACAO.json` — each Lean project of this repository, each theorem the kernel read, its statement, its axioms and its state (`fechado` closed, `condicional` conditional, `aberto-sorry` open)
 * `TEOREMAS.csv` — each declared `theorem`/`lemma`: file, line, state in the kernel (`nao_checado` = not checked) and, if not checked, why (in Portuguese)
 * `BUILD_LOG.txt` — one block per project: Lean version, result, errors
