@@ -1,82 +1,13 @@
 {
  "source_repository": "ShantiDraconis/M-Core",
- "source_commit": "5a3a27bcd24f9e302526d6569b446c422605550f",
- "source_commit_date": "2026-11-09T21:00:26Z",
- "files": 611,
- "lean_files": 605,
+ "source_commit": "390e3781109fa42e977d143caa9204ed94166a7b",
+ "source_commit_date": "2026-10-27T20:01:22Z",
+ "files": 589,
+ "lean_files": 583,
  "verified_commit": "390e3781109fa42e977d143caa9204ed94166a7b",
- "verification_generated_at": "2026-11-05T15:19:16+00:00",
- "lean_files_added_after_verified_commit": [
-  "atk-kernel/ATK/FracoesBernoulli.lean",
-  "atk-kernel/ATK/FracoesChi.lean",
-  "atk-kernel/ATK/FracoesEscala.lean",
-  "atk-kernel/ATK/FracoesFermions.lean",
-  "atk-kernel/ATK/FracoesFermionsRH.lean",
-  "atk-kernel/ATK/FracoesGama.lean",
-  "atk-kernel/ATK/FracoesGamaZeros.lean",
-  "atk-kernel/ATK/FracoesLinearizacao.lean",
-  "atk-kernel/ATK/FracoesMalha.lean",
-  "atk-kernel/ATK/FracoesMalhaZeros.lean",
-  "atk-kernel/ATK/FracoesParRecorde.lean",
-  "atk-kernel/ATK/FracoesPrimons.lean",
-  "atk-kernel/ATK/FracoesSAT.lean",
-  "atk-kernel/ATK/FracoesSATMedia.lean",
-  "atk-kernel/ATK/FracoesZerosTriviais.lean",
-  "atk-kernel/ATK/OSExemplo.lean",
-  "atk-kernel/ATK/OSLacuna.lean",
-  "atk-kernel/ATK/OSProcesso.lean",
-  "atk-kernel/ATK/OSSimetria.lean",
-  "atk-kernel/ATK/OSTransferencia.lean",
-  "atk-kernel/ATK/ZeroClasses/PontesRH.lean",
-  "atk-kernel/ATK/ZeroClasses/PontesRHAbscissa.lean"
- ],
- "lean_files_changed_after_verified_commit": [
-  "atk-kernel/ATK.lean"
- ],
- "published_at": "2026-11-09T21:00:48Z",
- "published_by": "incremental update of the MVEI mirror (only the files added or changed after the verified commit)",
- "kernel_check_after_verified_commit": {
-  "file": "mvei/AFTER_VERIFIED_COMMIT.csv",
-  "theorems": 262,
-  "ci": {
-   "repository": "ShantiDraconis/M-Core (private)",
-   "workflow_job": "Lean 4 + Mathlib — compilação e auditoria de axiomas",
-   "run_id": 42087496333,
-   "commit": "f51683c",
-   "result": "T1 GREEN: CERTIFIED 8821/8821 theorems with only the standard axioms; sources_sha256 9809bbd14ce17794246df727bf65aa6ab3957ad3775987ae22c151aa218f98bd (round 107: FracoesFermions, FracoesFermionsRH, FracoesZerosTriviais; the later commits change only audits/ and Python)"
-  },
-  "local": "`lake build` of the added modules with Lean v4.34.1 (the `atk-kernel` toolchain) and `#print axioms` for each theorem. All depend only on `propext`, `Classical.choice` and `Quot.sound` (a few on a subset of them); the ones whose closure needs the whole Mathlib (`FracoesMalhaZeros`, `FracoesFermionsRH`) were certified by the CI runs above. None uses `sorry`, `admit`, `native_decide` or a declared `axiom`.",
-  "ci_earlier": [
-   {
-    "repository": "ShantiDraconis/M-Core (private)",
-    "workflow_job": "Lean 4 + Mathlib — compilação e auditoria de axiomas",
-    "run_id": 42060186887,
-    "commit": "d8156ac",
-    "result": "T1 GREEN: 8790/8790 theorems with only the standard axioms; sources_sha256 f1eec42429f70d285ddc6c9b41ef66c47f361a6082c6cea8eb6b9de7d7ab139a (rounds 105–106: FracoesLinearizacao, FracoesPrimons; the merge commits after it change only audits/)"
-   },
-   {
-    "repository": "ShantiDraconis/M-Core (private)",
-    "workflow_job": "Lean 4 + Mathlib — compilação e auditoria de axiomas",
-    "run_id": 42042630073,
-    "commit": "f8ee71c",
-    "result": "T1 GREEN: 8765/8765 theorems with only the standard axioms; sources_sha256 65198347440b822f21fb3f26f0d970a651ccfcabc4cfb3ecac4f88a4c3ddbb5f (round 105: FracoesMalha, FracoesMalhaZeros)"
-   },
-   {
-    "repository": "ShantiDraconis/M-Core (private)",
-    "workflow_job": "Lean 4 + Mathlib — compilação e auditoria de axiomas",
-    "run_id": 41917163252,
-    "commit": "14cb7fc",
-    "result": "T6 GREEN: 8741/8741 theorems with only the standard axioms; sources_sha256 1f002f591987f141cd38570a2361e04a08977cc3424475201edc031d8f03989e",
-    "note": "the Lean and Lake files of 14cb7fc and of the published commit 05ce1d7 (merge of PR #181) are identical"
-   },
-   {
-    "repository": "ShantiDraconis/M-Core (private)",
-    "workflow_job": "Lean 4 + Mathlib — compilação e auditoria de axiomas",
-    "run_id": 41828386817,
-    "commit": "a777620",
-    "result": "T1 GREEN: 8665/8665 theorems with only the standard axioms; sources_sha256 f844898a5e67989235a5fe7c5e32490a88c3e5098d11857878b901d1bb64a797",
-    "note": "the Lean and Lake files of a777620 and of the published commit 21a802b are identical (git diff a777620 21a802b touches only audits/)"
-   }
-  ]
- }
+ "verification_generated_at": "2026-11-06T00:22:08+00:00",
+ "lean_files_added_after_verified_commit": [],
+ "lean_files_changed_after_verified_commit": [],
+ "published_at": "2026-11-09T23:12:38Z",
+ "published_by": "MVEI tools/publicar_espelhos.py"
 }

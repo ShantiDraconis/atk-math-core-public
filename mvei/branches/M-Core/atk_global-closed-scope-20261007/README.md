@@ -5,7 +5,7 @@ Lean sources from the branch `atk/global-closed-scope-20261007` of the private r
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 13 — closed 3, conditional 0, open 1, proof error 0, not reached 9, no result 0.
 * History: 10 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `c3aebafdc358374bc7b867c2a694d27a1122a9529e28e30f12f3613a7b9bf61d`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_global-closed-scope-20261007/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `90f8e9589833d7794a625d3ebb8b73eaa6623b252e8d4f1f7de0a1fe60894853`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_global-closed-scope-20261007/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

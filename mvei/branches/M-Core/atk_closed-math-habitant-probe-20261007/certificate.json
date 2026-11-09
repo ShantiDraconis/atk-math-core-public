@@ -38,7 +38,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-05T15:19:16+00:00",
+  "generated_at": "2026-11-06T00:22:08+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -154,6 +154,6 @@
   "lean/MCore/FinalProofRegistry.lean": "de3e92e27df2fb982e52696be13cdf93f8b6971fc557489d660f7393509d1284",
   "lean/MCore/Habitants.lean": "3d17ef08322b88bb9bdb89dd4f3efeb00d2ef2ef12d5bf01627c643f7ea2b506"
  },
- "published_at": "2026-11-05T17:43:15Z",
- "certificate_sha256": "52ac980dbaed093f9613959fd963c6c28c7cdee14d5e56f8cae8e279aa29be2e"
+ "published_at": "2026-11-09T23:13:12Z",
+ "certificate_sha256": "af02e17e92183ddf8ca0e82ec8a2c89438c437bf5420168cf9a049243eb71344"
 }

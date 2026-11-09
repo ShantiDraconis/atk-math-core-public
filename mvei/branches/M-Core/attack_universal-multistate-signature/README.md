@@ -5,7 +5,7 @@ Lean sources from the branch `attack/universal-multistate-signature` of the priv
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 16 — closed 15, conditional 0, open 0, proof error 0, not reached 1, no result 0.
 * History: 10 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `f4648e23518b57b4a7e7f097af3c37a46a4e1009194594ad857678930856f61d`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/attack_universal-multistate-signature/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `7bacbe0af3d328c48f739105c5971bcc31fbd0ac2071e6d9f7425330788ba070`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/attack_universal-multistate-signature/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

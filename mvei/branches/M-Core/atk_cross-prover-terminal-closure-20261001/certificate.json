@@ -163,7 +163,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-05T15:19:16+00:00",
+  "generated_at": "2026-11-06T00:22:08+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -330,6 +330,6 @@
   "lean/MCore/ATK/StructuralDefect.lean": "35d09396dc6fb98dde9dc7d952ad4dcafa3ebb63012509d88b5f597389359bd3",
   "lean/MCore/ATK/UniversalProducerTheorem.lean": "b5b17a53f50bda02a22853f318faed9512472923c062198f103521e5eef2af70"
  },
- "published_at": "2026-11-05T17:43:15Z",
- "certificate_sha256": "cca20a9aa046d302b5a40c3c9ad4e535234e0132ae62349df90c70292cab5655"
+ "published_at": "2026-11-09T23:13:12Z",
+ "certificate_sha256": "ecba357bf1c3aed38dab1971da1a7b1ce6af8b46474c6db3a53572042e1d1bbe"
 }

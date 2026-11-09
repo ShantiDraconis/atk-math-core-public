@@ -113,7 +113,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-05T15:19:16+00:00",
+  "generated_at": "2026-11-06T00:22:08+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -366,6 +366,6 @@
   "lean/MCore/FinalFail/SevenProblemSignatures.lean": "bfeed1d2791b9f4d1e1a2877bd1209a80fefa27b317085fccd81d20fa6b47812",
   "lean/MCore/FinalFail/UniversalMultistateSignature.lean": "5b3e28b2acbd1d95500b91a557b7f333584a697f316522da3d3f790ebd022bac"
  },
- "published_at": "2026-11-05T17:43:14Z",
- "certificate_sha256": "fcea2f01a40c52f0d8cf97bc66451e99107d2027e92c1c5b95d28df2d53bfd19"
+ "published_at": "2026-11-09T23:13:11Z",
+ "certificate_sha256": "f15928c5c63a28c1e3ef29da1321191af052259bda8a068fa2b87ad02e5d1d07"
 }

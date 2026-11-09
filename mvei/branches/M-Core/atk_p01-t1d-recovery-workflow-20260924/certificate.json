@@ -148,7 +148,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-05T15:19:16+00:00",
+  "generated_at": "2026-11-06T00:22:08+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -212,10 +212,8 @@
    "name": "MCore.Real.P01FullVerifierReverseDecoderGap.reverse_decoder_length_from_correct",
    "file": "imports/pnp/cf885872/lean/MCore/Real/P01FullVerifierReverseDecoderGap.lean",
    "line": 25,
-   "state": "nao_alcancado",
-   "axioms_beyond_standard": [
-    "sorryAx"
-   ],
+   "state": "fechado",
+   "axioms_beyond_standard": [],
    "statement": "(R : ReverseDecoderCertificate) (phi : Circuit) : (R.scanReverse (encodeCircuit phi)).length <= (encodeCircuit phi).length"
   },
   {
@@ -283,7 +281,7 @@
    "statement": ": RecursiveFiniteControlParserClosed → RecursiveParserOperationalGap"
   }
  ],
- "closed": 13,
+ "closed": 14,
  "files_sha256": {
   "imports/pnp/44e3327a/lean/MCore/Real/P01FullVerifierPhysical.lean": "e8578eaaa92f9c1f976710ad674d561b2031bb8741ed44b7ed62fc26783d90cb",
   "imports/pnp/85d1031d/lean/MCore/Real/P01VerifierComposition.lean": "7d3383402858e8dfde062f1b2f036a92fd95d96b585473ede6ef550c2a7fcb66",
@@ -294,6 +292,7 @@
   "imports/pnp/cf885872/lean/MCore/Real/P01FullVerifierPhysicalMoves.lean": "2257354a0680e2bdc3251311ada1078384cc645980f2ee55a95b3e4bb58fc8ba",
   "imports/pnp/cf885872/lean/MCore/Real/P01FullVerifierPhysicalShuttles.lean": "d08436f99ef94b82ee6126ba6e6863756c7419447fd98c27b6008bcf036f7e1e",
   "imports/pnp/cf885872/lean/MCore/Real/P01FullVerifierReadWitnessLocal.lean": "a1c26884ade2f8bc16c38558f51ec88be82c2355581a034f58053be8974f6c5a",
+  "imports/pnp/cf885872/lean/MCore/Real/P01FullVerifierReverseDecoderGap.lean": "89c82b1a6c8edebce953f4a4697d19ebba30638fa1eca4a930f2393bdd3992cf",
   "imports/pnp/cf885872/lean/MCore/Real/P01FullVerifierShuttleReturn.lean": "0fa43be0a673bb8ba96010a275405f8fdf798635f5db1c089d21d8a0d59dea24",
   "imports/pnp/cf885872/lean/MCore/Real/P01FullVerifierStackSemantics.lean": "6fb31e646d52e215a4165ace00f8bca0d1809265510459e14ebd3c619f0b4de3",
   "imports/pnp/cf885872/lean/MCore/Real/P01FullVerifierTraversal.lean": "b792b4dffa2c7e346fcd36e635c6d867a8a0898cfc5ee543c63ecc09666cdd1d",
@@ -309,6 +308,6 @@
   "lakefile.lean": "d453e9ad2bff22b6fae33e09b3771a25798cebf8872f4b6fd5416ce9feea174e",
   "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
  },
- "published_at": "2026-11-05T17:43:15Z",
- "certificate_sha256": "d6de1b4548de0341112ff424ee19a084781f0004463595fa1752da737670ca1b"
+ "published_at": "2026-11-09T23:13:12Z",
+ "certificate_sha256": "850b94ae8f7cc3e500fc2f30963d90ad6f3f6a54b6762cbe9b5a0a879075090f"
 }

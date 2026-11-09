@@ -93,7 +93,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-05T15:19:16+00:00",
+  "generated_at": "2026-11-06T00:22:08+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -172,6 +172,6 @@
   "lean/MCore/ATL/V3/Mining.lean": "0bb4020e1823153f757184ddc3f416baad3ba56152802e1b53d01c0186d28969",
   "lean/MCore/ATL/V3/Promotion.lean": "6c9d1225b5e64788827e7091474e4ca3e1221f2a58ae888d54ed7b85ab4053c0"
  },
- "published_at": "2026-11-05T17:43:15Z",
- "certificate_sha256": "ebdbe1d5d1c256d52a2e9650be6c7a1bb8b1c6d6c4a52b52d8d591052e2065b4"
+ "published_at": "2026-11-09T23:13:13Z",
+ "certificate_sha256": "033ef2a89bf9f6d8cb39347c0a1a49626f82fc05a977dbc4100f07ebd20f3df3"
 }

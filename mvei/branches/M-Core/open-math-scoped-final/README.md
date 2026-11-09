@@ -5,7 +5,7 @@ Lean sources from the branch `open-math-scoped-final` of the private repository 
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 1 — closed 1, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 63 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `3852bb4fe31d69e107cdf411f2d8d493eac19536a39deebf944229bb4d78edcf`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/open-math-scoped-final/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `52234852ea32ebb897be652c2262bad1d7923d15964b121279c7fe83fc923a3d`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/open-math-scoped-final/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

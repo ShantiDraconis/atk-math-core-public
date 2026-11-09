@@ -5,7 +5,7 @@ Lean sources from the branch `atk/research-program-parameters-20261019` of the p
 * Branch state: em andamento (not in the default branch).
 * Theorems only on branches, in this branch: 6 — closed 6, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 2 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `724ede590e1b13086626a28fa00087693ac9341812e59d6d9da9afb4980ee549`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_research-program-parameters-20261019/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `1d631f5a0d0d56f647300f362fb35d6e119f1ac11e6cf61f94bdbbe634bead70`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_research-program-parameters-20261019/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

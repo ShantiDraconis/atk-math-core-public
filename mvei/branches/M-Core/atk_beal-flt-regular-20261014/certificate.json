@@ -28,7 +28,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-05T15:19:16+00:00",
+  "generated_at": "2026-11-06T00:22:08+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0",
    "leanprover/lean4:v4.34.1",
@@ -153,6 +153,6 @@
   "atk-flt/lakefile.toml": "6e5a3a9cf734f3325144ae17c9c5d3174467618cdc613dd34401138623cb9181",
   "atk-flt/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
  },
- "published_at": "2026-11-05T17:43:15Z",
- "certificate_sha256": "b37cd8838c3aa4a322d7fc06dcac94c3d21ee6b30307e1632b5b441ac0020219"
+ "published_at": "2026-11-09T23:13:12Z",
+ "certificate_sha256": "7955ec951b7d0ed7b748c113a11529b6ed04200e9677a41f343ae6834e2a4ff5"
 }

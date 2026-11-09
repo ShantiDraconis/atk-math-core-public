@@ -5,7 +5,7 @@ Lean sources from the branch `cert/final-fail-projective-brain-v1-bf17e3a4` of t
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 6 — closed 6, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 2 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `22b037366b563697b23a61aac20565fa9e5c5cb6ba8b83e188a8bbd819cabf9f`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/cert_final-fail-projective-brain-v1-bf17e3a4/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `efa735e88230352d21404df36d42f9196cc1b3cc3f29c490bb4db477739d0a6a`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/cert_final-fail-projective-brain-v1-bf17e3a4/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

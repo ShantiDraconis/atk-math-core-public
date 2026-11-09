@@ -5,7 +5,7 @@ Lean sources from the branch `atk/universal-terminal-closure-20260930` of the pr
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 19 — closed 19, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 30 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `291ee4352a6408960dcb81d108d6b2be7a901649eb3ee3f35cfca44994569e5e`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_universal-terminal-closure-20260930/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `908d256da274d05b30eec3b96d63ea6a1e56ec266591ee343d2632eed56d0cb0`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_universal-terminal-closure-20260930/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

@@ -5,7 +5,7 @@ Lean sources from the branch `attack/proposed-hypothesis-20260929` of the privat
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 24 — closed 24, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 2 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `3c536ce3aee96c3ab29a40b287e5c86c2db3d92b784164e517f71356aede9f2a`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/attack_proposed-hypothesis-20260929/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `e57ba8271ff9072597dde03c4f4e0c5847d940ac6997fc6692014af5b7a8df8e`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/attack_proposed-hypothesis-20260929/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

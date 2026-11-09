@@ -28,9 +28,9 @@ Each row is a branch of a private repository of ShantiDraconis with theorems tha
 | M-Core | `atk/reducoes-externas-20261015` | 2026-10-16 | em andamento | 15 / 28 | 16 | 4 | [certificate](../mvei/branches/M-Core/atk_reducoes-externas-20261015/README.md) |
 | M-Core | `atk/rh-euler-audit-20261016` | 2026-10-16 | em andamento | 15 / 18 | 4 | 4 | [certificate](../mvei/branches/M-Core/atk_rh-euler-audit-20261016/README.md) |
 | M-Core | `attack/universal-multistate-signature` | 2026-09-27 | parada | 15 / 16 | 9 | 10 | [certificate](../mvei/branches/M-Core/attack_universal-multistate-signature/README.md) |
+| M-Core | `atk/p01-t1d-recovery-workflow-20260924` | 2026-09-24 | parada | 14 / 15 | 24 | 28 | [certificate](../mvei/branches/M-Core/atk_p01-t1d-recovery-workflow-20260924/README.md) |
 | M-Core | `atk/belnap-honest-status-20261020` | 2026-10-20 | em andamento | 14 / 14 | 16 | 8 | [certificate](../mvei/branches/M-Core/atk_belnap-honest-status-20261020/README.md) |
 | M-Core | `attack/unified-terminal-logic-20260921` | 2026-09-21 | parada | 14 / 14 | 10 | 34 | [certificate](../mvei/branches/M-Core/attack_unified-terminal-logic-20260921/README.md) |
-| M-Core | `atk/p01-t1d-recovery-workflow-20260924` | 2026-09-24 | parada | 13 / 15 | 23 | 28 | [certificate](../mvei/branches/M-Core/atk_p01-t1d-recovery-workflow-20260924/README.md) |
 | M-Core | `atk/beal-flt-regular-20261014` | 2026-10-14 | em andamento | 13 / 13 | 3 | 4 | [certificate](../mvei/branches/M-Core/atk_beal-flt-regular-20261014/README.md) |
 | M-Core | `atk/global-audit-20261008` | 2026-10-11 | parada | 12 / 12 | 22 | 14 | [certificate](../mvei/branches/M-Core/atk_global-audit-20261008/README.md) |
 | M-Core | `attack/multistate-signature-20260926` | 2026-09-27 | parada | 12 / 12 | 8 | 10 | [certificate](../mvei/branches/M-Core/attack_multistate-signature-20260926/README.md) |

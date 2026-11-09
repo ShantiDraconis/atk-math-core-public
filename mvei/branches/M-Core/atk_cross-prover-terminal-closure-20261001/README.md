@@ -5,7 +5,7 @@ Lean sources from the branch `atk/cross-prover-terminal-closure-20261001` of the
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 18 — closed 11, conditional 0, open 0, proof error 0, not reached 7, no result 0.
 * History: 31 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `cca20a9aa046d302b5a40c3c9ad4e535234e0132ae62349df90c70292cab5655`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_cross-prover-terminal-closure-20261001/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `ecba357bf1c3aed38dab1971da1a7b1ce6af8b46474c6db3a53572042e1d1bbe`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_cross-prover-terminal-closure-20261001/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

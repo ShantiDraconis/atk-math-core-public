@@ -5,7 +5,7 @@ Lean sources from the branch `research/closed-empty-external-20260924` of the pr
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 7 — closed 6, conditional 0, open 0, proof error 1, not reached 0, no result 0.
 * History: 20 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `6dbd04572e4740b8ba7d07ec9d91b027505356566101e410c7cdf9b90d6424bc`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/research_closed-empty-external-20260924/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `90296acc7ad088b71f782de8cdba513430729e7ccd8d1716364a5ac869dd9fbb`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/research_closed-empty-external-20260924/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

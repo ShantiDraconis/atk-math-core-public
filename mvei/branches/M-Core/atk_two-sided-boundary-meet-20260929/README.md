@@ -5,7 +5,7 @@ Lean sources from the branch `atk/two-sided-boundary-meet-20260929` of the priva
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 5 — closed 5, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 2 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `47e38f9c8c6c26a519e0d692a3e9070fdcbbdb42659f46a7cbc6b61517cb548f`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_two-sided-boundary-meet-20260929/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `080cf83c84c8f3002145e391e45899da434ea45d6a101330f941b0220e8d60c5`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_two-sided-boundary-meet-20260929/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

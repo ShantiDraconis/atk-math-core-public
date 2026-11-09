@@ -5,7 +5,7 @@ Lean sources from the branch `atk/two-sided-material-closure-20261001` of the pr
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 19 — closed 19, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 31 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `33955e3bf77ce2f6a77cc326504a5614e8957298e8b48ef41c406d43dec06750`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_two-sided-material-closure-20261001/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `3da07d494ab856c61f7d86be3203b3c6b0a6ed8a062cf1cccfcceee36a49d8b1`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_two-sided-material-closure-20261001/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 
