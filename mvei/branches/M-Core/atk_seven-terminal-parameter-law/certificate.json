@@ -98,7 +98,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-06T00:22:08+00:00",
+  "generated_at": "2026-11-10T04:38:10+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -951,6 +951,6 @@
   "lean/MCore/FinalFail/SevenTerminalParameterLaw.lean": "b9dba747e81e7a8a6f950bd282baa4942a8fe0ccb7b7e26be46fffea24fb8693",
   "lean/MCore/FinalFail/UniversalTerminalClosure.lean": "fb3ff48d134a3b80d70f1923cc58e8339d3f7b2211b1c9214085ac79389f8170"
  },
- "published_at": "2026-11-09T23:13:03Z",
- "certificate_sha256": "1a6b13dad60454728164daa88f2a1b1de9e5f796af9e092cbb0e8e978e304ce6"
+ "published_at": "2026-11-11T15:17:14Z",
+ "certificate_sha256": "747cede1136ea76da2629a9c5fd8ccfc07bab549745595bbabd44e28a6be819a"
 }

@@ -5,7 +5,7 @@ Lean sources from the branch `atk/ym-wilson-loop-area-law-20261019` of the priva
 * Branch state: em andamento (not in the default branch).
 * Theorems only on branches, in this branch: 2 — closed 2, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 1 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `449ab00a6f26e55005a7577f207b441eb5a2ad3b002b47cd774857d0fd8a42b6`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_ym-wilson-loop-area-law-20261019/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `056a4757c4a186042fcb7e04eec2cd6d0e823db9bce9af3673183c1abd55174d`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_ym-wilson-loop-area-law-20261019/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

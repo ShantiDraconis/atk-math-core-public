@@ -5,7 +5,7 @@ Lean sources from the branch `parametros-modelo` of the private repository `Shan
 * Branch state: em andamento (not in the default branch).
 * Theorems only on branches, in this branch: 57 — closed 57, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 3 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `70d3348e528dcd4dbf99081e72a76ff93f558c744cdfde34646c13392f0d2cb4`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/parametros-modelo/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `4ddf69d7ef9fadfb052ddd1e0f2c17bf7f9ee00d85d9e40b1ef793d8dc8b7f83`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/parametros-modelo/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

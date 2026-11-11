@@ -5,7 +5,7 @@ Lean sources from the branch `atk/universal-multistate-signature-20260926` of th
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 28 — closed 25, conditional 0, open 1, proof error 0, not reached 2, no result 0.
 * History: 21 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `f15928c5c63a28c1e3ef29da1321191af052259bda8a068fa2b87ad02e5d1d07`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_universal-multistate-signature-20260926/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `f02528e47082bd4db22deae07bfc1aef2b4b61494da29ee50e6524cd31da3547`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_universal-multistate-signature-20260926/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

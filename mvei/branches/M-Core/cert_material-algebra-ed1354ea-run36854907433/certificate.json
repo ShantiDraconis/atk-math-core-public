@@ -283,7 +283,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-06T00:22:08+00:00",
+  "generated_at": "2026-11-10T04:38:10+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -339,6 +339,6 @@
   "lean/MCore/FinalFail/SemanticParallel.lean": "4666459c91dfd15a983a51731e128256f2abb127c504bd46fc9b28ff64c03b18",
   "lean/MCore/FinalFail/SevenLocalNuclei.lean": "79fc27dc336362b4b164e1457f92d5ae670f7d765c9e479ca451f5c8ce346f7d"
  },
- "published_at": "2026-11-09T23:13:19Z",
- "certificate_sha256": "6b5ddecd765d8148f35b54f6154a231a78fd3e28f4a6f01c804b8c70fa040a54"
+ "published_at": "2026-11-11T15:17:28Z",
+ "certificate_sha256": "2e5abf66e2fa427d4d23cc7e181b6da04ba5836425995eb455f48f4e8620b7e4"
 }

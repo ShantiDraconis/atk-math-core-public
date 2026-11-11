@@ -5,7 +5,7 @@ Lean sources from the branch `attack/unified-terminal-logic-20260921` of the pri
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 14 — closed 14, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 34 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `6c5f2c1263bcfbf0e7f1ec2a743024e21eaeb06f7f569a5f2c01ad22350230fd`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/attack_unified-terminal-logic-20260921/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `018142594c2e678539f13832fcb1b5468d1ab4417a5debf5fc8fef18dc0c3741`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/attack_unified-terminal-logic-20260921/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

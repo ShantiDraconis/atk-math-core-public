@@ -5,7 +5,7 @@ Lean sources from the branch `atk/bsd-mathlib-v434-probe` of the private reposit
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 3 — closed 3, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 4 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `b230c1b130fbd417b486bbe63d07fd207e5424820bba346b239897bbabe7ab51`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_bsd-mathlib-v434-probe/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `b37fc61a61360d3ac01e73f563b13bf11ff293fdb6a2e530856115934cb72821`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_bsd-mathlib-v434-probe/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

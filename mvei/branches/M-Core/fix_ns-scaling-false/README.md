@@ -5,7 +5,7 @@ Lean sources from the branch `fix/ns-scaling-false` of the private repository `S
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 8 — closed 8, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 26 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `6e57d66a97b0361109e93dd5f30ca0916ec0fa2542d3732e28fdb71b14eabd43`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/fix_ns-scaling-false/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `89a8519880b50a892d3643400ae70aaa24e5f79903b87689f372b275e7d9842a`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/fix_ns-scaling-false/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

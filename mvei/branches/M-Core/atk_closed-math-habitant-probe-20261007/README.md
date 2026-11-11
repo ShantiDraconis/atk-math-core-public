@@ -5,7 +5,7 @@ Lean sources from the branch `atk/closed-math-habitant-probe-20261007` of the pr
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 9 — closed 6, conditional 0, open 0, proof error 0, not reached 3, no result 0.
 * History: 6 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `af02e17e92183ddf8ca0e82ec8a2c89438c437bf5420168cf9a049243eb71344`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_closed-math-habitant-probe-20261007/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `3b97faf9757f958c1f58edf02e6b1a0b1e795a4e944cac25fa435571d369953b`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_closed-math-habitant-probe-20261007/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

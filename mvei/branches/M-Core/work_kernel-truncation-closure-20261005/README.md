@@ -5,7 +5,7 @@ Lean sources from the branch `work/kernel-truncation-closure-20261005` of the pr
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 39 — closed 36, conditional 0, open 0, proof error 2, not reached 1, no result 0.
 * History: 41 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `b5de87d3bccbef6c58c9c9e895198326611db41ce0b86e6d6e0fd4ea9d58b81c`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/work_kernel-truncation-closure-20261005/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `bec04273c6d91a6b366ee51e88c763f91ecaeb475a4b896a8fc175328021b467`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/work_kernel-truncation-closure-20261005/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

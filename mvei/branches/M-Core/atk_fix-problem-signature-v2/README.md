@@ -5,7 +5,7 @@ Lean sources from the branch `atk/fix-problem-signature-v2` of the private repos
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 5 — closed 5, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 21 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `ec47a6ccf88d1f08f6006328d172cb9f60482fbfcc6eb1fb277d40ed2264d969`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_fix-problem-signature-v2/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `769a211615a0c69c12ddfc80b4832c92e6347f5fa3ba46c13b5f38bc7ed003ae`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_fix-problem-signature-v2/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

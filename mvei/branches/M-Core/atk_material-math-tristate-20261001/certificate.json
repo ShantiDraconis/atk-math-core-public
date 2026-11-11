@@ -1268,7 +1268,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-06T00:22:08+00:00",
+  "generated_at": "2026-11-10T04:38:10+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -4721,6 +4721,6 @@
   "lean/MCore/MaterialMath/TriState/Tripotent.lean": "0c538d7add40b799319eca53081cac4120de8395f94b343195187bfc158eb06e",
   "lean/MCore/MaterialMath/UnconditionalRoot.lean": "b205535cb336edc34a9ce43c9b84df607223e29fb5539fc6b0f184825692659e"
  },
- "published_at": "2026-11-09T23:13:02Z",
- "certificate_sha256": "d054da54d5879f73d466b33edec4f0e16ae603a3982f263f53a2687009ddd5c8"
+ "published_at": "2026-11-11T15:17:14Z",
+ "certificate_sha256": "9813cfff03c6ddd19547c02a6236d9a0034f9def4f325d213e54cf739aac429c"
 }

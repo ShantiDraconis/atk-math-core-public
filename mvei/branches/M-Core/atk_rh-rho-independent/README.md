@@ -5,7 +5,7 @@ Lean sources from the branch `atk/rh-rho-independent` of the private repository 
 * Branch state: em andamento (not in the default branch).
 * Theorems only on branches, in this branch: 719 — closed 660, conditional 0, open 47, proof error 3, not reached 9, no result 0.
 * History: 40 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `a452cca73740335f1a69cc31d8f49a7e6b3f63fa245ff4247103a37ab3be9e74`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_rh-rho-independent/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `86db654697eee4961faeb3ed73ec753391257f744d1a0e2d39f3f6d4751e56b9`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_rh-rho-independent/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

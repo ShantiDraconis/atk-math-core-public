@@ -5,7 +5,7 @@ Lean sources from the branch `atk/p01-t1d-recovery-workflow-20260924` of the pri
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 15 — closed 14, conditional 0, open 0, proof error 0, not reached 0, no result 1.
 * History: 28 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `850b94ae8f7cc3e500fc2f30963d90ad6f3f6a54b6762cbe9b5a0a879075090f`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_p01-t1d-recovery-workflow-20260924/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `8d38579beccab16ed1ee62377e254d3697ec1fc77aa892b095a99359e407c775`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_p01-t1d-recovery-workflow-20260924/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

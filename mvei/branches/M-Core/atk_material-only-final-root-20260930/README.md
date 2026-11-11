@@ -5,7 +5,7 @@ Lean sources from the branch `atk/material-only-final-root-20260930` of the priv
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 19 — closed 19, conditional 0, open 0, proof error 0, not reached 0, no result 0.
 * History: 56 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `4855debd7207b58e5a736f6e94261cefd012e66e4c1a8b1486fb0b5133e072b9`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_material-only-final-root-20260930/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `cb90bed701f275f69289cabc467272b2a02ab4b386582cd238312d51059c2e36`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_material-only-final-root-20260930/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

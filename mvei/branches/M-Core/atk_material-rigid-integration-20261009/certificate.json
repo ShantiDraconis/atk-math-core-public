@@ -18,7 +18,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-06T00:22:08+00:00",
+  "generated_at": "2026-11-10T04:38:10+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -53,6 +53,6 @@
   "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
   "lean/ATK/GlobalMaterialDense.lean": "a917232cd75c0c6419b4276c6917a714bca8b1af0599d7d672a1df56e5ab5d87"
  },
- "published_at": "2026-11-09T23:13:19Z",
- "certificate_sha256": "73a4ce4390632daf7e733a8ea7a6195eceb221c5cda5b285b4b6fca63d50edec"
+ "published_at": "2026-11-11T15:17:29Z",
+ "certificate_sha256": "c9a3fb942504805a3d496b2685033fb672ae615728be2c08bc2204cd3e4a98a6"
 }

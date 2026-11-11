@@ -163,7 +163,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-06T00:22:08+00:00",
+  "generated_at": "2026-11-10T04:38:10+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -337,6 +337,6 @@
   "lean/MCore/ATK/StructuralDefect.lean": "35d09396dc6fb98dde9dc7d952ad4dcafa3ebb63012509d88b5f597389359bd3",
   "lean/MCore/ATK/TwoSidedMaterialClosure.lean": "e891df3899cd8a4e428988f842b3e63205dbbc6e98c80a2ad17179a937f4cac4"
  },
- "published_at": "2026-11-09T23:13:12Z",
- "certificate_sha256": "3da07d494ab856c61f7d86be3203b3c6b0a6ed8a062cf1cccfcceee36a49d8b1"
+ "published_at": "2026-11-11T15:17:22Z",
+ "certificate_sha256": "808b68b0f7db86e500e7982b8056263be60fe63f4d6b692c0fc06dfb49f3b58b"
 }

@@ -633,7 +633,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-06T00:22:08+00:00",
+  "generated_at": "2026-11-10T04:38:10+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -1618,6 +1618,6 @@
   "lean/MCore/MaterialMath/TriStateTerminalClosure.lean": "bb74c15dff74cf6b2b515c57f027beec4eac291c5858ebfa38dbdcbde26c896c",
   "lean/MCore/MaterialMath/TwoSidedMaterialResolution.lean": "75a23758b105ca6d072f59d193a1f0d2c52ee130cfee4f4c84e9a94a1cbfeab5"
  },
- "published_at": "2026-11-09T23:13:02Z",
- "certificate_sha256": "8907fe5d8bd4b2d669135bc62a4d76c60b4b13dfe3be6f6f236901e979e99b18"
+ "published_at": "2026-11-11T15:17:14Z",
+ "certificate_sha256": "d4259cebd4dec1af3dd3048084824c2c79e825535f96d83b1309b7ca7ebcbe0c"
 }

@@ -58,7 +58,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-06T00:22:08+00:00",
+  "generated_at": "2026-11-10T04:38:10+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -187,6 +187,6 @@
   "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
   "lean/MCore/FinalFail/GlobalClosedScope.lean": "2d877102b693ef6fe6b00061e26a2ff5247ed7e5b50aaaacc801c60e96063f5b"
  },
- "published_at": "2026-11-09T23:13:12Z",
- "certificate_sha256": "90f8e9589833d7794a625d3ebb8b73eaa6623b252e8d4f1f7de0a1fe60894853"
+ "published_at": "2026-11-11T15:17:23Z",
+ "certificate_sha256": "4d9e23433a061bb51d224a0462366144dfb1d9fc7e1a9ceb5a0e4abf5ed26a02"
 }

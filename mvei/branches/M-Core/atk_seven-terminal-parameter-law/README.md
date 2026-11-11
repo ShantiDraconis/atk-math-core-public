@@ -5,7 +5,7 @@ Lean sources from the branch `atk/seven-terminal-parameter-law` of the private r
 * Branch state: parada (not in the default branch).
 * Theorems only on branches, in this branch: 98 — closed 82, conditional 0, open 0, proof error 16, not reached 0, no result 0.
 * History: 18 commit(s) of this branch that are not in the default branch, with date and subject, in `certificate.json`.
-* `certificate.json` (SHA-256 of its content: `1a6b13dad60454728164daa88f2a1b1de9e5f796af9e092cbb0e8e978e304ce6`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_seven-terminal-parameter-law/SOURCES.sha256`.
+* `certificate.json` (SHA-256 of its content: `747cede1136ea76da2629a9c5fd8ccfc07bab549745595bbabd44e28a6be819a`) lists every theorem with its state and the axioms beyond the standard three, and the SHA-256 of every published file. From the repository root: `sha256sum -c mvei/branches/M-Core/atk_seven-terminal-parameter-law/SOURCES.sha256`.
 
 Closed means the kernel accepted the proof and it depends only on `propext`, `Classical.choice` and `Quot.sound`; it proves the statement written in the file and is not a claim that an open problem is solved.
 

@@ -18,7 +18,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-06T00:22:08+00:00",
+  "generated_at": "2026-11-10T04:38:10+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -79,6 +79,6 @@
   "lean/MCore/FinalFail/SevenLocalNuclei.lean": "79fc27dc336362b4b164e1457f92d5ae670f7d765c9e479ca451f5c8ce346f7d",
   "lean/MCore/FinalFail/TwoSidedBoundary.lean": "a6233a555e2c2c7915f130ee786154adc49b50c43922f5eea90fe4ba434dbe1a"
  },
- "published_at": "2026-11-09T23:13:13Z",
- "certificate_sha256": "080cf83c84c8f3002145e391e45899da434ea45d6a101330f941b0220e8d60c5"
+ "published_at": "2026-11-11T15:17:24Z",
+ "certificate_sha256": "06e50c12b0e03ebaf696cfbe511094e2e957ef65154b8139851316efb8812bfd"
 }

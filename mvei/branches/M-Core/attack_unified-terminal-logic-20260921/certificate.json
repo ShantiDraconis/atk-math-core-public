@@ -178,7 +178,7 @@
   }
  ],
  "verification": {
-  "generated_at": "2026-11-06T00:22:08+00:00",
+  "generated_at": "2026-11-10T04:38:10+00:00",
   "lean": [
    "leanprover/lean4:v4.19.0"
   ],
@@ -316,6 +316,6 @@
   "lean/MCore/TopologyLimitClosed.lean": "95b4790d7a4281800858aaef0b87dd50d885341eda798a2f8d7d7cdb7a3f9e65",
   "lean/MCore/UnifiedTerminalLogic.lean": "bb855b28a7d5c0851570aa639c321f7fef818aba62fc69ccac055735018b4917"
  },
- "published_at": "2026-11-09T23:13:12Z",
- "certificate_sha256": "6c5f2c1263bcfbf0e7f1ec2a743024e21eaeb06f7f569a5f2c01ad22350230fd"
+ "published_at": "2026-11-11T15:17:23Z",
+ "certificate_sha256": "018142594c2e678539f13832fcb1b5468d1ab4417a5debf5fc8fef18dc0c3741"
 }
