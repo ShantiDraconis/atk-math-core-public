@@ -17,7 +17,7 @@ The author's content is licensed under the [PolyForm Noncommercial License 1.0.0
 <!-- mvei:start -->
 ## Lean sources and kernel check (MVEI)
 
-[`imports/M-Core/`](imports/M-Core/) holds the Lean sources of `ShantiDraconis/M-Core` at commit `390e378` (2026-10-27): 589 files. In the MVEI verification the Lean kernel closed 11 977 theorems here (9 992 unique, without the lemmas Lean generates itself), with 6 conditional and 2 open (`sorry`). A closed theorem proves the statement written in the file; it is not a claim that an open problem is solved. Statements, axioms, the build log and how to reproduce: [`mvei/README.md`](mvei/README.md).
+[`imports/M-Core/`](imports/M-Core/) holds the Lean sources of `ShantiDraconis/M-Core` at commit `eab918e` (2026-11-12): 613 files. In the MVEI verification (commit `390e378`) the Lean kernel closed 11 977 theorems here (9 992 unique, without the lemmas Lean generates itself), with 6 conditional and 2 open (`sorry`). The 24 Lean files added after that commit hold 359 more theorems, all closed with only the standard axioms (M-Core CI and a local build). A closed theorem proves the statement written in the file; it is not a claim that an open problem is solved. Statements, axioms, the build log and how to reproduce: [`mvei/README.md`](mvei/README.md).
 <!-- mvei:end -->
 
 <!-- mvei-branches:start -->
