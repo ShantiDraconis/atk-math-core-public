@@ -1,0 +1,28 @@
+name: Audit pinned R01 concrete bridge
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/r01-pinned-concrete.yml'
+permissions:
+  contents: read
+jobs:
+  concrete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 751835c6e1aa915d261828e5a120345bc5d2462c
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: ShantiDraconis/atk-riemann-public
+          ref: 7a7e6fed29712247731d5bf8447cc252a0d0d7b2
+          path: public-r01
+          persist-credentials: false
+      - name: Compile the concrete bridge and audit its assumptions
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          ATK_CHECKOUT="$GITHUB_WORKSPACE" bash public-r01/research/r01-rational-spectral-exclusion/verify.sh
