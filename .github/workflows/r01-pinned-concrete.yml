@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: ShantiDraconis/atk-riemann-public
-          ref: 80b26e0e8bba6ba6d7d73e2e716e3df9a0d6983a
+          ref: 6097070813cfbb3c3ed6e4892fc12bc1dfc10ea2
           path: public-r01
           persist-credentials: false
       - name: Compile the concrete bridge and audit its assumptions
